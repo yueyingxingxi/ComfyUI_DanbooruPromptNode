@@ -54,7 +54,7 @@ class DanbooruPromptGenerator:
                 "custom_quality": ("STRING", {
                     "multiline": True, 
                     "default": "",
-                    "placeholder": "关闭enable_quality时输入自定义质量词\n例如：masterpiece\nbest quality\nhigh resolution"
+                    "placeholder": "关闭enable_quality时输入自定义质量词\n例如：masterpiece,best quality,high resolution"
                 }),
                 
                 # 2. 人物预设自定义输入
@@ -103,19 +103,19 @@ class DanbooruPromptGenerator:
                 "custom_weather_time": ("STRING", {
                     "multiline": True, 
                     "default": "",
-                    "placeholder": "关闭enable_weather时输入自定义天气/时间标签\n例如：day\nnight\nsunny\nrainy"
+                    "placeholder": "关闭enable_weather时输入自定义天气/时间标签\n例如：day,night,sunny,rainy"
                 }),
                 # Effects模块自定义输入
                 "custom_effects": ("STRING", {
                     "multiline": True, 
                     "default": "",
-                    "placeholder": "关闭enable_effects时输入自定义效果标签\n例如：watercolor (medium)\ncinematic lighting\nbokeh"
+                    "placeholder": "关闭enable_effects时输入自定义效果标签\n例如：watercolor (medium),cinematic lighting,bokeh"
                 }),
                 # 负面提示词模块自定义输入
                 "custom_negative": ("STRING", {
                     "multiline": True, 
                     "default": "",
-                    "placeholder": "关闭enable_negative时输入自定义负面提示词\n例如：low quality\nworst quality\nbad anatomy"
+                    "placeholder": "关闭enable_negative时输入自定义负面提示词\n例如：low quality,worst quality,bad anatomy"
                 }),
 
             },
